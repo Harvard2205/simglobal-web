@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIMGLOBAL | Sistemas de Ingeniería y Mantenimiento Global</title>
+  <meta name="description"
+    content="SimGlobal brinda soporte industrial de calidad para procesos y mantenimiento de excelencia. Ingeniería y mantenimiento industrial especializado.">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+  <header id="header">
+    <nav class="container">
+      <a href="#inicio" class="logo">
+        <img src="/assets/simglobal-logo-transparency.png" alt="SIMGLOBAL" id="header-logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio" data-i18n="nav-home">Inicio</a></li>
+        <li><a href="#nosotros" data-i18n="nav-about">Nosotros</a></li>
+        <li><a href="#servicios" data-i18n="nav-services">Servicios</a></li>
+        <li><a href="#clientes" data-i18n="nav-clients">Clientes</a></li>
+        <li><a href="#contacto" data-i18n="nav-contact">Contacto</a></li>
+      </ul>
+      <div class="header-actions">
+        <div class="lang-toggle">
+          <button class="active" data-lang="es">ES</button>
+          <span>|</span>
+          <button data-lang="en">EN</button>
+        </div>
+        <a href="#contacto" class="btn btn-primary" data-i18n="nav-quote">Cotizar</a>
+      </div>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <video class="hero-bg-video" autoplay loop muted playsinline poster="/assets/hero.png">
+        <source src="/assets/maquinaria.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content" data-aos>
+        <h1 data-i18n="hero-title">Sistemas de Ingeniería y Mantenimiento Global</h1>
+        <p data-i18n="hero-subtext">Somos el aliado estratégico de cada proyecto, brindando soluciones personalizadas
+          que impulsan la
+          competitividad y garantizan resultados confiables.</p>
+        <div class="hero-btns">
+          <a href="#nosotros" class="btn btn-primary" data-i18n="hero-btn">Conócenos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="section-padding">
+      <div class="container">
+        <div class="about-intro text-center" data-aos>
+          <h2 class="mb-2" data-i18n="about-title">Sobre Nuestra Empresa</h2>
+          <p data-i18n="about-p1">Nuestra Fortaleza; Es ofrecer soluciones integrales de ingeniería personalizadas para
+            optimizar el rendimiento y la eficiencia de nuestros clientes; ya que diseñamos según sus necesidades
+            específicas
+            en cada proyecto.
+          </p>
+
+        </div>
+
+        <div class="grid-3 mb-4">
+          <div class="mission-card" data-aos>
+            <h3 data-i18n="mission-title">Misión</h3>
+            <p data-i18n="mission-text">Maximizar y garantizar soluciones enfocadas al cuidado del medio ambiente, la
+              sustentabilidad y la seguridad bajo el estricto orden ético, alineándonos a las necesidades de nuestro
+              cliente y a los estandares mas altos de calidad.</p>
+          </div>
+          <div class="mission-card" data-aos>
+            <h3 data-i18n="vision-title">Visión</h3>
+            <p data-i18n="vision-text">Ser una empresa reconocida por resultados eficientes y éticos en el cuidado y
+              la mejora de sistemas de manufactura y medio ambiente. Generando valor a costo y largo plazo a nuestros
+              clientes, colaboradores y la comunidad.</p>
+          </div>
+          <div class="mission-card" data-aos>
+            <h3 data-i18n="goal-title">Objetivo</h3>
+            <p data-i18n="goal-text">Nuestro principal objetivo es dar soluciones a sistemas de ingeniería; diseño,
+              fabricación, programación, mantenimiento integral, instalaciones, montajes para maquinaria, equipos y
+              servicios de procesos productivos, con alcance llave en mano.</p>
+          </div>
+        </div>
+
+        <section id="vertical-video" class="video-section-container mb-4">
+          <div class="grid-2 align-center">
+            <div class="video-placeholder-container" data-aos>
+              <!-- Vertical Video with Manual Controls -->
+              <div class="video-wrapper">
+                <video id="main-video" muted playsinline class="placeholder-9-16" style="object-fit: cover;">
+                  <source src="/assets/videosimglobal2.mp4" type="video/mp4">
+                  Tu navegador no soporta videos.
+                </video>
+                <button id="video-play-btn" class="video-play-overlay">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+            </div>
+            <div class="video-text-content" data-aos>
+              <div class="text-wrapper">
+                <p data-i18n="video-text">Estamos comprometidos con la excelencia en cada aspecto de nuestras
+                  operaciones.
+                  Nos guiamos por un conjunto de valores fundamentales que sustentan nuestra misión de ofrecer
+                  soluciones
+                  innovadoras, sostenibles y de alta calidad a nuestros clientes.</p>
+                <button id="gallery-trigger" class="btn btn-outline mt-2">Galería de videos</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <h3 class="text-center mb-2" data-aos data-i18n="values-title">Nuestros Valores</h3>
+        <div class="grid-4" data-aos>
+          <!-- Value 1 -->
+          <div class="value-card-static value-resp">
+            <div class="value-overlay"></div>
+            <h4 data-i18n="value-1-title">Responsabilidad</h4>
+            <div class="value-text-static">
+              <p data-i18n="value-1-text">“Cumplir a tiempo con los compromisos adquiridos con nuestros clientes”</p>
+            </div>
+          </div>
+          <!-- Value 2 -->
+          <div class="value-card-static value-calidad">
+            <div class="value-overlay"></div>
+            <h4 data-i18n="value-2-title">Calidad</h4>
+            <div class="value-text-static">
+              <p data-i18n="value-2-text">“Tenemos un compromiso con la calidad y la precisión en cada proyecto y
+                servicio ofrecido, respaldado por un equipo altamente capacitado y especializado en lo conceptual y
+                experiencia practica”</p>
+            </div>
+          </div>
+          <!-- Value 3 -->
+          <div class="value-card-static value-clientes">
+            <div class="value-overlay"></div>
+            <h4 data-i18n="value-3-title">Nuestros Clientes</h4>
+            <div class="value-text-static">
+              <p data-i18n="value-3-text">“NUESTRA RAZÓN DE SER”</p>
+            </div>
+          </div>
+          <!-- Value 4 -->
+          <div class="value-card-static value-producto">
+            <div class="value-overlay"></div>
+            <h4 data-i18n="value-4-title">Nuestro Producto</h4>
+            <div class="value-text-static">
+              <p data-i18n="value-4-text">“Garantizar la satisfacción de nuestros clientes, ya que diseñamos según sus
+                necesidades específicas”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section-padding bg-light texture-bg">
+      <div class="container">
+        <h2 class="text-center mb-4" data-aos data-i18n="services-title">Nuestros Servicios</h2>
+        <div class="grid-3 services-grid" data-aos>
+          <!-- Service 1 -->
+          <div class="service-card">
+            <img src="/assets/sistemas-electricos.png" alt="Sistemas Eléctricos">
+            <div class="service-overlay">
+              <h3 data-lang-es="Sistemas Eléctricos" data-lang-en="Electrical Systems">Sistemas Eléctricos</h3>
+              <p data-lang-es="" data-lang-en="Design, installation and wiring.">Diseño,
+                instalación y cableado.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 2 -->
+          <div class="service-card">
+            <img src="/assets/automatizacion.png" alt="Automatización">
+            <div class="service-overlay">
+              <h3 data-lang-es="Automatización" data-lang-en="Automation">Automatización</h3>
+              <p data-lang-es="Desarrollo de máquinas, PLC y HMI." data-lang-en="Machine development, PLC and HMI.">
+                Desarrollo de máquinas, PLC y HMI.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 3 -->
+          <div class="service-card">
+            <img src="/assets/arquitectura-obra-civil.png" alt="Arquitectura y Obra Civil">
+            <div class="service-overlay">
+              <h3 data-lang-es="Arquitectura y Obra Civil" data-lang-en="Architecture & Civil Work">Arquitectura y Obra
+                Civil</h3>
+              <p data-lang-es="Diseño arquitectónico y acabados industriales."
+                data-lang-en="Architectural design and industrial finishes.">Diseño arquitectónico y acabados
+                industriales.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 4 -->
+          <div class="service-card">
+            <img src="/assets/desmontaje.jpg" alt="Montaje y Desmontaje">
+            <div class="service-overlay">
+              <h3 data-lang-es="Montaje y Desmontaje" data-lang-en="Assembly & Disassembly">Montaje y Desmontaje</h3>
+              <p data-lang-es="Soluciones llave en mano para equipos industriales."
+                data-lang-en="Turnkey solutions for industrial equipment.">Soluciones llave en mano para equipos
+                industriales.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 5 -->
+          <div class="service-card">
+            <img src="/assets/service-2.png" alt="Programación y Configuración">
+            <div class="service-overlay">
+              <h3 data-lang-es="Programación y Configuración" data-lang-en="Programming & Configuration">Programación y
+                Configuración</h3>
+              <p data-lang-es="Expertís en marcas reconocidas de control."
+                data-lang-en="Expertise in recognized control brands.">Expertís en marcas reconocidas de control.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 6 -->
+          <div class="service-card">
+            <img src="/assets/hero.png" alt="Pailería y Soldadura">
+            <div class="service-overlay">
+              <h3 data-lang-es="Pailería y Soldadura" data-lang-en="Metalwork & Welding">Pailería y Soldadura</h3>
+              <p data-lang-es="Tuberías soldables y procesos de ensamble de alta precisión."
+                data-lang-en="Weldable pipes and high-precision assembly processes.">Tuberías soldables y procesos de
+                ensamble de alta precisión.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 7 -->
+          <div class="service-card">
+            <img src="/assets/service-1.png" alt="Mantenimiento">
+            <div class="service-overlay">
+              <h3 data-lang-es="Mantenimiento" data-lang-en="Maintenance">Mantenimiento</h3>
+              <p data-lang-es="Preventivo y correctivo para sistemas mecánicos y eléctricos."
+                data-lang-en="Preventive and corrective for mechanical and electrical systems.">Preventivo y correctivo
+                para sistemas mecánicos y eléctricos.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+          <!-- Service 8 -->
+          <div class="service-card">
+            <img src="/assets/service-2.png" alt="Refacciones">
+            <div class="service-overlay">
+              <h3 data-lang-es="Refacciones" data-lang-en="Spare Parts">Refacciones</h3>
+              <p data-lang-es="Fabricación de piezas para llenadoras y empacadoras."
+                data-lang-en="Manufacture of parts for fillers and packers.">Fabricación de piezas para llenadoras y
+                empacadoras.</p>
+              <a href="#contacto" class="service-link" data-i18n="nav-contact">Solicitar información</a>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section id="organigrama" class="section-padding texture-bg">
+      <div class="container">
+        <h2 class="text-center mb-4" data-aos data-i18n="org-title">Organigrama</h2>
+        <div class="org-container" data-aos>
+          <div class="tree">
+            <ul>
+              <li>
+                <div class="org-node main-node tooltip-container">
+                  <h4>Director General</h4>
+                  <p>Tomas Fuentes Martinez</p>
+                  <div class="org-tooltip">
+                    Tel: +52 221 333 8353<br>Mail: t.fuentes@simglobal.mx
+                  </div>
+                </div>
+                <ul>
+                  <!-- Div 1 -->
+                  <li>
+                    <div class="org-node">
+                      <h4>Director de ventas para America Latina</h4>
+                      <p>Nelson J. Polanco</p>
+                    </div>
+                    <ul>
+                      <li>
+                        <div class="org-node sub-node">
+                          <h4>Gerente de ventas Nacional</h4>
+                          <p>Juventino Fabian G.</p>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
+                  <!-- Div 2 -->
+                  <li>
+                    <div class="org-node tooltip-container">
+                      <h4>Gerente de Ingeniería y Servicio Técnico</h4>
+                      <p>Felipe Dominguez A.</p>
+                      <div class="org-tooltip">
+                        Tel: +52 722 421 2383<br>Mail: f.dominguez@simglobal.mx
+                      </div>
+                    </div>
+                    <ul>
+                      <li>
+                        <div class="org-node sub-node">
+                          <h4>Ing de Instalación, Montaje de Maquinaria y Equipo</h4>
+                          <p>Tomas Reynoso H.</p>
+                        </div>
+                      </li>
+                      <li>
+                        <div class="org-node sub-node">
+                          <h4>Ing de Control y automatización</h4>
+                          <p>Carlos J. Reynoso H.</p>
+                        </div>
+                        <ul>
+                          <li>
+                            <div class="org-node sub-node tooltip-container">
+                              <h4>Jefe de Taller Maquinado y Ensamble</h4>
+                              <p>Alfredo Castañeda C.</p>
+                              <div class="org-tooltip edge-tooltip-left">
+                                Tel: +52 551 531 8158<br>Mail: a.castañeda@simglobal.mx
+                              </div>
+                            </div>
+                          </li>
+                          <li>
+                            <div class="org-node sub-node">
+                              <h4>Jefe de Taller de Soldadura y Pallería</h4>
+                              <p>Andrés Flores J.</p>
+                            </div>
+                          </li>
+                          <li>
+                            <div class="org-node sub-node">
+                              <h4>Jefe de Seguridad Industrial</h4>
+                              <p>Elía Fernanda Garcia M.</p>
+                            </div>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <!-- Div 3 -->
+                  <li>
+                    <div class="org-node tooltip-container">
+                      <h4>Contralor</h4>
+                      <p>Arlahe Acevedo V.</p>
+                      <div class="org-tooltip">
+                        Tel: +52 722 852 7275<br>Mail: a.acevedo@simglobal.mx
+                      </div>
+                    </div>
+                    <ul>
+                      <li>
+                        <div class="org-node sub-node">
+                          <h4>Recursos Humanos</h4>
+                          <p>Sofía I. Fuentes A.</p>
+                        </div>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="clientes" class="section-padding bg-light texture-bg">
+      <div class="container">
+        <h2 class="text-center mb-4" data-aos data-i18n="clients-title">Nuestros Clientes</h2>
+        <div class="client-slider-container" data-aos>
+          <div class="client-slider-track">
+            <!-- Set 1 -->
+            <div class="client-logo">
+              <img src="/assets/alen-del-norte.png" alt="Alen del Norte">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/alfaparf.png" alt="Alfaparf">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/cocacola-femsa.png" alt="Coca-Cola FEMSA">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/genomalab.png" alt="Genomma Lab">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/grupo_penafiel.png" alt="Grupo Peñafiel">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/hormiga-demag.jpeg" alt="Hormiga Demag">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/iusa.png" alt="IUSA">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/nestle.png" alt="Nestle">
+            </div>
+            <!-- Set 2 (for infinite loop) -->
+            <div class="client-logo">
+              <img src="/assets/alen-del-norte.png" alt="Alen del Norte">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/alfaparf.png" alt="Alfaparf">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/cocacola-femsa.png" alt="Coca-Cola FEMSA">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/genomalab.png" alt="Genomma Lab">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/grupo_penafiel.png" alt="Grupo Peñafiel">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/hormiga-demag.jpeg" alt="Hormiga Demag">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/iusa.png" alt="IUSA">
+            </div>
+            <div class="client-logo">
+              <img src="/assets/nestle.png" alt="Nestle">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section-padding contact-section">
+      <div class="container contact-container">
+        <div class="grid-2 contact-grid">
+          <div class="contact-text" data-aos>
+            <h2 class="mb-2" data-i18n="contact-title">Contáctanos</h2>
+            <p class="mb-4" data-i18n="contact-subtitle">¿Tiene un proyecto en mente? Estamos listos para brindarle el
+              mejor soporte técnico e
+              industrial con soluciones personalizadas.</p>
+            <div class="contact-info">
+              <div class="info-item mb-1">
+                <strong>Tomas Fuentes:</strong>
+                <span>+52 (221) 333 8353</span>
+              </div>
+              <div class="info-item mb-1">
+                <strong>Nelson Polanco:</strong>
+                <span>+1 (829) 874 5777</span>
+              </div>
+              <div class="info-item mb-1">
+                <strong>Juventino Fabian:</strong>
+                <span>+52 (722) 427 6055</span>
+              </div>
+              <div class="info-item mb-1">
+                <strong>Email:</strong>
+                <span>t.fuentes@simglobal.mx</span>
+              </div>
+            </div>
+          </div>
+          <div class="glass-form" data-aos>
+            <form id="contactForm">
+              <div class="form-group">
+                <input type="text" name="nombre" data-i18n="form-name" placeholder="Nombre Completo" required>
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" data-i18n="form-email" placeholder="Correo Electrónico" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" name="telefono" data-i18n="form-phone" placeholder="Teléfono">
+              </div>
+              <div class="form-group">
+                <textarea name="mensaje" rows="5" data-i18n="form-msg" placeholder="Cuéntenos sobre su proyecto"
+                  required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-full" data-i18n="form-btn">Enviar Mensaje</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-padding">
+    <div class="container">
+      <div class="grid-4">
+        <div>
+          <div class="logo mb-2">
+            <img src="/assets/simglobal-logo-transparency.png" alt="SIMGLOBAL"
+              style="height: 40px; filter: brightness(0) invert(1);">
+          </div>
+          <p data-lang-es="Líderes en Soporte Industrial, Ingeniería y Mantenimiento Global."
+            data-lang-en="Leaders in Industrial Support, Engineering, and Global Maintenance.">Líderes en Soporte
+            Industrial, Ingeniería y Mantenimiento Global.</p>
+          <p class="mt-2"><strong>Web:</strong> www.simglobal.mx</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer-nav">Navegación</h4>
+          <ul>
+            <li><a href="#inicio" data-i18n="nav-home">Inicio</a></li>
+            <li><a href="#nosotros" data-i18n="nav-about">Nosotros</a></li>
+            <li><a href="#servicios" data-i18n="nav-services">Servicios</a></li>
+            <li><a href="#clientes" data-i18n="nav-clients">Clientes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer-contact">Contacto</h4>
+          <p>Puebla / Estado de México / República Mexicana</p>
+          <p>t.fuentes@simglobal.mx</p>
+          <p>+52 (221) 333 8353</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer-social">Redes Sociales</h4>
+          <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        <p data-i18n="footer-copy">&copy; 2026 SIMGLOBAL. Todos los derechos reservados. Expertos en Ingeniería de
+          Manufactura.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="video-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h3 class="text-center mb-2">Galería de Videos</h3>
+      <div class="gallery-grid">
+        <!-- 6 spaces for videos -->
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/video1simglobal.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal2.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal3.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal4.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal5.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal6.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal7.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+        <div class="gallery-item"><video playsinline muted preload="none">
+            <source src="/assets/videosimglobal8.mp4#t=0.1" type="video/mp4">
+          </video>
+          <div class="play-overlay">▶</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Widget -->
+  <a href="https://wa.me/5212213338353?text=He%20visitado%20el%20sitio%20de%20simglobal%20y%20necesito%20informes"
+    class="whatsapp-float" id="whatsapp-widget" target="_blank" rel="noopener noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
