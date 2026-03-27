@@ -52,7 +52,10 @@ const i18n = {
         "footer-nav": "Navegación",
         "footer-contact": "Contacto",
         "footer-social": "Redes Sociales",
-        "footer-copy": "&copy; 2026 SIMGLOBAL. Todos los derechos reservados. Expertos en Ingeniería de Manufactura."
+        "footer-copy": "&copy; 2026 SIMGLOBAL. Todos los derechos reservados. Expertos en Ingeniería de Manufactura.",
+        "form-success-msg": "Gracias por contactarnos, nos comunicaremos en breve. También puedes enviarnos un mensaje por WhatsApp.",
+        "form-success-btn": "Enviar WhatsApp",
+        "gallery-modal-title": "Galería de Videos"
     },
     en: {
         "nav-home": "Home",
@@ -106,7 +109,10 @@ const i18n = {
         "footer-nav": "Navigation",
         "footer-contact": "Contact",
         "footer-social": "Social Media",
-        "footer-copy": "&copy; 2026 SIMGLOBAL. All rights reserved. Experts in Manufacturing Engineering."
+        "footer-copy": "&copy; 2026 SIMGLOBAL. All rights reserved. Experts in Manufacturing Engineering.",
+        "form-success-msg": "Thank you for contacting us, we will get back to you shortly. You can also send us a message via WhatsApp.",
+        "form-success-btn": "Send WhatsApp",
+        "gallery-modal-title": "Video Gallery"
     }
 };
 
@@ -114,6 +120,7 @@ let currentLang = 'es';
 
 function updateLanguage(lang) {
     currentLang = lang;
+    document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (i18n[lang][key]) {
@@ -138,8 +145,17 @@ function updateLanguage(lang) {
     if (whatsappWidget) {
         const message = lang === 'es'
             ? "He%20visitado%20el%20sitio%20de%20simglobal%20y%20necesito%20informes"
-            : "I've%20visited%20the%20website%20and%20I%20need%20information";
+            : "I've%20visited%20the%20SIMGLOBAL%20website%20and%20I%20need%20more%20information";
         whatsappWidget.href = `https://wa.me/5212213338353?text=${message}`;
+    }
+
+    // Update Modal WhatsApp Link
+    const modalWaBtn = document.getElementById('modal-wa-btn');
+    if (modalWaBtn) {
+        const message = lang === 'es'
+            ? "He%20visitado%20el%20sitio%20de%20simglobal%20y%20necesito%20informes"
+            : "I've%20visited%20the%20SIMGLOBAL%20website%20and%20I%20need%20more%20information";
+        modalWaBtn.href = `https://wa.me/5212213338353?text=${message}`;
     }
 }
 
@@ -194,29 +210,70 @@ if (mainVideo && videoPlayBtn) {
 
 // Modal Logic
 const modal = document.getElementById('video-modal');
+const thankYouModal = document.getElementById('thank-you-modal');
 const galleryTrigger = document.getElementById('gallery-trigger');
-const closeModal = document.querySelector('.close-modal');
+const closeModals = document.querySelectorAll('.close-modal');
 
 if (modal && galleryTrigger) {
     galleryTrigger.addEventListener('click', () => {
         modal.style.display = 'block';
         document.body.style.overflow = 'hidden'; // Prevent scroll
     });
+}
 
-    closeModal.addEventListener('click', () => {
-        modal.style.display = 'none';
+closeModals.forEach(closeBtn => {
+    closeBtn.addEventListener('click', () => {
+        if (modal) modal.style.display = 'none';
+        if (thankYouModal) thankYouModal.style.display = 'none';
+        
         document.body.style.overflow = 'auto';
         // Stop all videos in modal
-        const modalVideos = modal.querySelectorAll('video');
-        modalVideos.forEach(v => v.pause());
-    });
-
-    window.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto';
+        if (modal) {
             const modalVideos = modal.querySelectorAll('video');
             modalVideos.forEach(v => v.pause());
+        }
+    });
+});
+
+window.addEventListener('click', (e) => {
+    if (e.target === modal || e.target === thankYouModal) {
+        if (modal) modal.style.display = 'none';
+        if (thankYouModal) thankYouModal.style.display = 'none';
+        
+        document.body.style.overflow = 'auto';
+        if (modal) {
+            const modalVideos = modal.querySelectorAll('video');
+            modalVideos.forEach(v => v.pause());
+        }
+    }
+});
+
+// Contact Form Submit Handling
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Simulate sending email (mailto fallback)
+        const formData = new FormData(contactForm);
+        const name = formData.get('nombre');
+        const email = formData.get('email');
+        const phone = formData.get('telefono');
+        const message = formData.get('mensaje');
+        
+        const mailtoParams = `subject=Solicitud de Contacto Web - ${name}&body=Nombre: ${name}%0AEmail: ${email}%0ATeléfono: ${phone}%0A%0AMensaje:%0A${message}`;
+        window.location.href = `mailto:t.fuentes@simglobal.mx?${mailtoParams}`;
+        
+        // Reset form
+        contactForm.reset();
+        
+        // Show thank you modal
+        if (thankYouModal) {
+            thankYouModal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            
+            // Re-apply language to modal to ensure it shows correct language
+            updateLanguage(currentLang);
         }
     });
 }
